@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Flight Ticket Booking</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h2>Flight Ticket Booking</h2>
+    <form id="bookingForm">
+      <label for="from">From</label>
+      <input type="text" id="from" name="from" placeholder="City or Airport" required>
+
+      <label for="to">To</label>
+      <input type="text" id="to" name="to" placeholder="City or Airport" required>
+
+      <label for="date">Departure Date</label>
+      <input type="date" id="date" name="date" required>
+
+      <label for="class">Class</label>
+      <select id="class" name="class">
+        <option value="economy">Economy</option>
+        <option value="business">Business</option>
+        <option value="first">First Class</option>
+      </select>
+
+      <label for="passengers">Number of Passengers</label>
+      <input type="number" id="passengers" name="passengers" min="1" value="1" required>
+
+      <button type="submit">Book Now</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
